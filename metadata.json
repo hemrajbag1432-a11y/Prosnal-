@@ -1,0 +1,6 @@
+{
+  "name": "Baby AI",
+  "description": "Futuristic multilingual personal AI assistant supporting English, Hindi, and Sambalpuri with voice, chat, and Android smart actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
